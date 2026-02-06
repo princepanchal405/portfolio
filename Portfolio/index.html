@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prince Panchal | Python Backend Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Prince Panchal - Python Backend Developer and aspiring Full Stack Developer. Building scalable backend systems and clean web experiences."
+  />
+
+  <!-- SEO -->
+  <meta name="author" content="Prince Panchal" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="nav__logo">
+        <span class="nav__logo-mark">PP</span>
+        <span class="nav__logo-text">Prince Panchal</span>
+      </a>
+
+      <button
+        class="nav__toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__content reveal">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Python Backend Developer</p>
+          <h1 id="hero-title" class="hero__title">
+            Hi, I'm <span>Prince Panchal</span>
+          </h1>
+          <p class="hero__subtitle">
+            Python Backend Developer | Aspiring Full Stack Developer
+          </p>
+          <p class="hero__tagline">
+            Building scalable backend systems and clean web experiences.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+
+            <!-- Replace href with your actual resume file if available -->
+            <a
+              href="Prince_Panchal_Resume.pdf"
+              class="btn btn--ghost"
+              download
+            >
+              Download Resume
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__aside">
+          <div class="hero__card">
+            <p class="hero__card-title">Open to Opportunities</p>
+            <p class="hero__card-text">
+              Looking for backend or full-stack roles where I can contribute to
+              real-world products, learn from experienced teams, and grow fast.
+            </p>
+            <div class="hero__pill-row">
+              <span class="pill">Python</span>
+              <span class="pill">Django</span>
+              <span class="pill">REST APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container section__content reveal">
+        <div class="section__header">
+          <h2 id="about-title" class="section__title">About Me</h2>
+          <p class="section__subtitle">
+            Enthusiastic and motivated Python Backend Developer
+          </p>
+        </div>
+        <div class="section__body">
+          <p class="section__text">
+            Enthusiastic and motivated Python Backend Developer with strong
+            foundation in Python, Django, Flask, and database management
+            (MySQL/MongoDB). Skilled in building REST APIs, CRUD applications,
+            and automating tasks. Quick learner, strong problem solver, and
+            eager to grow as a backend/full-stack developer in a dynamic
+            organization.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section--muted" id="skills" aria-labelledby="skills-title">
+      <div class="container section__content reveal">
+        <div class="section__header">
+          <h2 id="skills-title" class="section__title">Skills</h2>
+          <p class="section__subtitle">
+            A focused stack for building reliable, scalable applications
+          </p>
+        </div>
+
+        <div class="grid skills__grid">
+          <!-- Frontend -->
+          <article class="card skills__card">
+            <h3 class="card__title">Frontend</h3>
+            <p class="card__subtitle">Building clean and responsive UIs</p>
+            <div class="badge-row">
+              <span class="badge">HTML5</span>
+              <span class="badge">CSS3</span>
+              <span class="badge">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Backend -->
+          <article class="card skills__card">
+            <h3 class="card__title">Backend</h3>
+            <p class="card__subtitle">APIs and application logic</p>
+            <div class="badge-row">
+              <span class="badge">Python</span>
+              <span class="badge">Django</span>
+              <span class="badge">Flask</span>
+            </div>
+          </article>
+
+          <!-- Database -->
+          <article class="card skills__card">
+            <h3 class="card__title">Database</h3>
+            <p class="card__subtitle">Structured and document databases</p>
+            <div class="badge-row">
+              <span class="badge">MySQL</span>
+              <span class="badge">MongoDB</span>
+            </div>
+          </article>
+
+          <!-- Tools -->
+          <article class="card skills__card">
+            <h3 class="card__title">Tools</h3>
+            <p class="card__subtitle">Version control and collaboration</p>
+            <div class="badge-row">
+              <span class="badge">Git</span>
+              <span class="badge">GitHub</span>
+            </div>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="card skills__card skills__card--wide">
+            <h3 class="card__title">Soft Skills</h3>
+            <p class="card__subtitle">How I work with teams and problems</p>
+            <div class="badge-row badge-row--wrap">
+              <span class="badge badge--soft">Quick Learner</span>
+              <span class="badge badge--soft">Problem Solving</span>
+              <span class="badge badge--soft">Team Collaboration</span>
+              <span class="badge badge--soft">Time Management</span>
+              <span class="badge badge--soft">Logical Thinking</span>
+              <span class="badge badge--soft">Self-Motivation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container section__content reveal">
+        <div class="section__header">
+          <h2 id="experience-title" class="section__title">Experience</h2>
+          <p class="section__subtitle">
+            Hands-on experience as a Python Developer Intern
+          </p>
+        </div>
+
+        <article class="card experience__card">
+          <header class="experience__header">
+            <div>
+              <h3 class="experience__role">Python Developer Intern – Noida</h3>
+              <p class="experience__company">
+                Main Flow Services and Technologies Pvt. Ltd.
+              </p>
+            </div>
+            <p class="experience__dates">July 2023 – October 2023</p>
+          </header>
+          <ul class="experience__list">
+            <li>Completed 3-month internship as Python Developer Intern.</li>
+            <li>Worked on backend development and database operations.</li>
+            <li>Built small modules and CRUD applications.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section--muted" id="projects" aria-labelledby="projects-title">
+      <div class="container section__content reveal">
+        <div class="section__header">
+          <h2 id="projects-title" class="section__title">Projects</h2>
+          <p class="section__subtitle">
+            Practical projects showcasing my backend and web skills
+          </p>
+        </div>
+
+        <div class="grid projects__grid">
+          <!-- Project 1 -->
+          <article class="card project__card">
+            <h3 class="card__title">Student Management System</h3>
+            <p class="card__text">
+              CRUD-based system to manage student data with validation and
+              exception handling. Focused on reliable data operations and clear
+              error flows.
+            </p>
+            <div class="badge-row">
+              <span class="badge">Python</span>
+              <span class="badge">MySQL</span>
+            </div>
+            <a
+              href="https://github.com/princepanchal405"
+              class="btn btn--ghost btn--small"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub
+            </a>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project__card">
+            <h3 class="card__title">Personal Portfolio Website</h3>
+            <p class="card__text">
+              Responsive portfolio website designed with a modern layout and
+              clean typography, deployed using GitHub Pages.
+            </p>
+            <div class="badge-row">
+              <span class="badge">HTML</span>
+              <span class="badge">CSS</span>
+              <span class="badge">Git</span>
+              <span class="badge">GitHub</span>
+            </div>
+            <a
+              href="https://github.com/princepanchal405"
+              class="btn btn--ghost btn--small"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub
+            </a>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project__card">
+            <h3 class="card__title">Expense Tracker App</h3>
+            <p class="card__text">
+              Application to track daily expenses, store them in a database, and
+              generate useful reports for better financial awareness.
+            </p>
+            <div class="badge-row">
+              <span class="badge">Python</span>
+              <span class="badge">MySQL</span>
+            </div>
+            <a
+              href="https://github.com/princepanchal405"
+              class="btn btn--ghost btn--small"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container section__content reveal">
+        <div class="section__header">
+          <h2 id="education-title" class="section__title">Education</h2>
+          <p class="section__subtitle">
+            Formal education in computer applications and commerce
+          </p>
+        </div>
+
+        <div class="education">
+          <article class="card education__item">
+            <h3 class="education__degree">
+              BCA – Bachelor of Computer Applications
+            </h3>
+            <p class="education__school">Silver Oak University – 2025</p>
+            <p class="education__meta">CGPA: 8.04 / 10</p>
+          </article>
+
+          <article class="card education__item">
+            <h3 class="education__degree">HSC Commerce</h3>
+            <p class="education__school">2022</p>
+            <p class="education__meta">Percentage: 85%</p>
+          </article>
+
+          <article class="card education__item">
+            <h3 class="education__degree">SSC</h3>
+            <p class="education__school">2020</p>
+            <p class="education__meta">Percentage: 57%</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section--muted" id="contact" aria-labelledby="contact-title">
+      <div class="container section__content contact reveal">
+        <div class="section__header">
+          <h2 id="contact-title" class="section__title">Contact</h2>
+          <p class="section__subtitle">
+            Let's discuss how I can help your team
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Contact Info -->
+          <div class="contact__info">
+            <h3 class="contact__title">Contact Details</h3>
+            <ul class="contact__list">
+              <li>
+                <span class="contact__label">Location</span>
+                <span class="contact__value">
+                  Naroda, Ahmedabad, 382330
+                </span>
+              </li>
+              <li>
+                <span class="contact__label">Phone</span>
+                <a href="tel:+917984822783" class="contact__value">
+                  +91 79848 22783
+                </a>
+              </li>
+              <li>
+                <span class="contact__label">Email</span>
+                <a
+                  href="mailto:princepanchal405@gmail.com"
+                  class="contact__value"
+                >
+                  princepanchal405@gmail.com
+                </a>
+              </li>
+              <li>
+                <span class="contact__label">GitHub</span>
+                <a
+                  href="https://github.com/princepanchal405"
+                  class="contact__value"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  github.com/princepanchal405
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact__form-wrapper">
+            <h3 class="contact__title">Send a Message</h3>
+            <!-- Note: This is a front-end only form. Connect to a backend or service to make it functional. -->
+            <form class="form" id="contactForm" novalidate>
+              <div class="form__field">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                />
+                <p class="form__error" data-error-for="name"></p>
+              </div>
+
+              <div class="form__field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+                <p class="form__error" data-error-for="email"></p>
+              </div>
+
+              <div class="form__field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Briefly describe what you'd like to discuss"
+                  required
+                ></textarea>
+                <p class="form__error" data-error-for="message"></p>
+              </div>
+
+              <button type="submit" class="btn btn--primary form__submit">
+                Submit
+              </button>
+              <p class="form__success" id="formSuccess" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <p class="footer__text">
+        © 2026 Prince Panchal | All Rights Reserved
+      </p>
+      <a href="#top" class="footer__link">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
